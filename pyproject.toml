@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zerotier-ui"
+version = "1.0.0"
+description = "ZeroTier-UI — a modern desktop front-end for ZeroTier on Linux"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["PyQt6>=6.5"]
+
+[project.scripts]
+zerotier-ui = "zerotier_ui.__main__:main"
+
+[tool.setuptools]
+packages = ["zerotier_ui"]
+
+[tool.setuptools.package-data]
+zerotier_ui = ["icon.svg"]
